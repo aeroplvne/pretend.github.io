@@ -1445,7 +1445,7 @@ button#bookmark-button:hover{background: var(--text-c4);transition: 0.1s linear 
 x-bookmark-list input[type="checkbox"] + div label::after{background-color:transparent!important;}
 #bookmark-list input[type="checkbox"]:checked + div {opacity: 1!important;}
 x-bookmark-list input[type="checkbox"]:checked + div label::after{font-size: 12px !important;content: "\F633" !important;font-family: bootstrap-icons !important;left: 4px!important;top: 4px;color:#fff!important;}
-x-bookmark-list input[type="checkbox"]:not(:checked) + div label::after{font-size: 12px !important;content: "\F5D4" !important;font-family: bootstrap-icons !important;left: 4px!important;top: 4px;color:#fff!important;}
+x-bookmark-list input[type="checkbox"]:not(:checked) + div label::after{font-size: 12px !important;content: "\F63C" !important;font-family: bootstrap-icons !important;left: 4px!important;top: 4px;color:#fff!important;}
 #bookmark-list input[type="checkbox"]:checked + div label {background: var(--deg-4)!important;}
 x-bookmark-list input[type="checkbox"]:not(:checked) + div label {background: var(--deg-3)!important;}
 
