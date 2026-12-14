@@ -976,28 +976,64 @@ body.ptd_phone .ptd_profil_guest .ptd_profil_main_c4 { display: none !important;
  {
 
 
-    .ptd_profil_main .ptd_profil_main_bottom #switcheroo ul.switcheroo__squircles {
+    .ptd_profil_main .ptd_profil_main_bottom {
+  min-width: 0 !important;
+}
+
+.ptd_profil_main .ptd_profil_main_bottom #switcheroo {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.ptd_phone .ptd_profil_main_bottom #switcheroo {
+  height: auto !important;
+  max-height: none !important;
+}
+
+.ptd_profil_main .ptd_profil_main_bottom #switcheroo ul.switcheroo__squircles {
   display: grid !important;
   flex-direction: unset !important;
-  grid-template-columns: repeat(auto-fill, 70px) !important;
+  grid-template-columns: repeat(auto-fill, 140px) !important;
   grid-template-rows: repeat(2, 140px) !important;
   grid-auto-flow: row !important;
   grid-auto-rows: 140px !important;
+  grid-auto-columns: 140px !important;
   gap: 4px !important;
   width: 100% !important;
+  max-width: 100% !important;
   height: max-content !important;
   min-width: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
   justify-content: start !important;
   align-content: start !important;
+  box-sizing: border-box !important;
 }
 
-    
-body.ptd_phone .ptd_profil_main_bottom #switcheroo {height: auto!important;max-height: fit-content!important;}
-   
-.ptd_profil_main .ptd_profil_main_bottom #switcheroo li.switcheroo__squircle {width: 140px!important;height: 140px!important;}
-.ptd_profil_main .ptd_profil_main_bottom #switcheroo .switcheroo__avatar {width: 140px!important;height: 140px!important;}
+.ptd_profil_main .ptd_profil_main_bottom #switcheroo li.switcheroo__squircle {
+  width: 140px !important;
+  height: 140px !important;
+  min-width: 140px !important;
+  max-width: 140px !important;
+  min-height: 140px !important;
+  max-height: 140px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.ptd_profil_main .ptd_profil_main_bottom #switcheroo .switcheroo__avatar {
+  width: 140px !important;
+  height: 140px !important;
+}
+
+.ptd_profil_main .ptd_profil_main_bottom #switcheroo .switcheroo__avatar img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
 
     
 .category#c1 .cate_tt{width:100%!important;padding: 10px 0!important;}
