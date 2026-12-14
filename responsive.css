@@ -975,8 +975,27 @@ body.ptd_phone .ptd_profil_guest .ptd_profil_main_c4 { display: none !important;
   and (-webkit-min-device-pixel-ratio: 2)
  {
 
+
+    .ptd_profil_main .ptd_profil_main_bottom #switcheroo ul.switcheroo__squircles {
+  display: grid !important;
+  flex-direction: unset !important;
+  grid-template-columns: repeat(auto-fill, 70px) !important;
+  grid-template-rows: repeat(2, 140px) !important;
+  grid-auto-flow: row !important;
+  grid-auto-rows: 140px !important;
+  gap: 4px !important;
+  width: 100% !important;
+  height: max-content !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  justify-content: start !important;
+  align-content: start !important;
+}
+
+    
 body.ptd_phone .ptd_profil_main_bottom #switcheroo {height: auto!important;max-height: fit-content!important;}
-    .ptd_profil_main .ptd_profil_main_bottom #switcheroo ul.switcheroo__squircles {grid-template-rows: repeat(2, 140px)!important;grid-auto-columns: 140px!important;}
+   
 .ptd_profil_main .ptd_profil_main_bottom #switcheroo li.switcheroo__squircle {width: 140px!important;height: 140px!important;}
 .ptd_profil_main .ptd_profil_main_bottom #switcheroo .switcheroo__avatar {width: 140px!important;height: 140px!important;}
 
